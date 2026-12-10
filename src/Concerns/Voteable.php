@@ -49,9 +49,8 @@ trait Voteable
     }
 
     /**
+     * @param 1|2|3|4 $mode
      * @param array<int, string>|null $divisors
-     *
-     * @phpstan-param 1|2|3|4 $mode
      */
     public function downvotersCountForHumans(
         int $precision = 1,
@@ -200,9 +199,8 @@ trait Voteable
     }
 
     /**
+     * @param 1|2|3|4 $mode
      * @param array<int, string>|null $divisors
-     *
-     * @phpstan-param 1|2|3|4 $mode
      */
     public function upvotersCountForHumans(int $precision = 1, int $mode = PHP_ROUND_HALF_UP, $divisors = null): string
     {
@@ -243,9 +241,8 @@ trait Voteable
     }
 
     /**
+     * @param 1|2|3|4 $mode
      * @param array<int, string>|null $divisors
-     *
-     * @phpstan-param 1|2|3|4 $mode
      */
     public function votersCountForHumans(int $precision = 1, int $mode = PHP_ROUND_HALF_UP, $divisors = null): string
     {
@@ -274,9 +271,8 @@ trait Voteable
     }
 
     /**
+     * @param 1|2|3|4 $mode
      * @param array<int, string>|null $divisors
-     *
-     * @phpstan-param 1|2|3|4 $mode
      */
     public function sumVotesForHumans(int $precision = 1, int $mode = PHP_ROUND_HALF_UP, $divisors = null): string
     {
@@ -302,9 +298,8 @@ trait Voteable
     }
 
     /**
+     * @param 1|2|3|4 $mode
      * @param array<int, string>|null $divisors
-     *
-     * @phpstan-param 1|2|3|4 $mode
      */
     public function sumUpvotesForHumans(int $precision = 1, int $mode = PHP_ROUND_HALF_UP, $divisors = null): string
     {
@@ -330,9 +325,8 @@ trait Voteable
     }
 
     /**
+     * @param 1|2|3|4 $mode
      * @param array<int, string>|null $divisors
-     *
-     * @phpstan-param 1|2|3|4 $mode
      */
     public function sumDownvotesForHumans(int $precision = 1, int $mode = PHP_ROUND_HALF_UP, $divisors = null): string
     {
